@@ -1,6 +1,6 @@
 # mixly console sync stamp (mixly-side publish)
-time=2026-12-19 13:00:09
+time=2026-12-20 13:00:13
 index.html	3151B	BC09205226C9
 style.css	10755B	1D793436A052
 app.js	59271B	473EC838256A
-snapshot.json	80672B	B41ACBFCBAE5
+snapshot.json	80672B	ADEC109FAC01
